@@ -159,7 +159,7 @@ const PUBLICATIONS = [
   // ── 2019 ──
   { title:"How Did the 2015 Political Crisis Affect Nepal in Economic and Social Respects?", authors:["Ryotaro Shimizu","Brenda Bushell","Masayuki Goto"], venue:"Environment and Ecology Research", year:2019, type:"journal", citations:2, links:{} },
   // ── 2018 ──
-  { title:"Proposal of a Purchase Behavior Analysis Model on an Electronic Commerce Site Using Questionnaire Data", authors:["Ryotaro Shimizu","Teppei Sakamoto","Haruka Yamashita","Masayuki Goto"], venue:"Total Quality Science", year:2018, date:"Dec 2018", type:"journal", citations:2, links:{} },
+  { title:"Proposal of a Purchase Behavior Analysis Model on an Electronic Commerce Site Using Questionnaire Data", authors:["Ryotaro Shimizu","Teppei Sakamoto","Haruka Yamashita","Masayuki Goto"], venue:"Total Quality Science", year:2018, date:"Dec 2018", type:"journal", citations:3, links:{} },
   { title:"Consumer Purchasing Behavior Model for Purchase History Data Stored in Credit Card", authors:["Ryotaro Shimizu","Haruka Yamashita","Ranna Tanaka","Masayuki Goto"], venue:"APIEMS", year:2018, date:"Dec 2018", type:"conference", citations:0, links:{} },
   { title:"クレジットとポイントを併用可能な多機能クレジットカードにおける利用履歴データの統合分析モデルの提案", authors:["清水良太郎","山下遥","上田雅夫","田中藍奈","後藤正幸"], venue:"SITA", year:2018, date:"Dec 2018", type:"domestic", citations:0, links:{} },
   { title:"クレジットとポイントを併用可能な多機能クレジットカードにおける利用履歴データの統合分析モデルの提案", authors:["清水良太郎","山下遥","上田雅夫","田中藍奈","後藤正幸"], venue:"価値創造マネジメントシンポジウム", year:2018, date:"Dec 2018", type:"domestic", citations:0, links:{} },
