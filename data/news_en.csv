@@ -1,5 +1,6 @@
 date,text,isNew
-Oct 2026,Won a local ward tennis tournament.,true
+Dec 2026,"Paper accepted at <a href=""https://iclr.cc/"" target=""_blank"">ICLR 2027</a>.",true
+Oct 2026,Won a local ward tennis tournament.,false
 Sep 2026,"Paper accepted at <a href=""https://neurips.cc/"" target=""_blank"">NeurIPS 2026</a>.",false
 Sep 2026,"Visited Amazon Berlin, Zalando Research, and Max Planck Institute, giving presentations and holding discussions with researchers at each organization.",false
 Sep 2026,Gave an invited talk at DFKI (German Research Center for Artificial Intelligence) on data science for resolving fashion-specific ambiguity in the agentic commerce era.,false

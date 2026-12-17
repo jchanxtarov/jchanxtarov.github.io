@@ -2,6 +2,8 @@
 // Auto-generated from data/publications.csv — do not edit directly.
 // Run: python scripts/build-data.py
 const PUBLICATIONS = [
+  // ── 2027 ──
+  { title:"Introspecting Alignment Shifts Beyond Behaviors Implanted Through Fine-Tuning", authors:["Kotaro Yoshida","Laura Gomezjurado Gonzalez","Yukinori Yamamoto","Yuji Naraki","Ryotaro Shimizu","Wenya Wang"], venue:"ICLR", year:2027, date:"Apr 2027", type:"conference", citations:0, links:{paper:"https://arxiv.org/abs/2608.04347"} },
   // ── 2026 ──
   { title:"Transferring Visual Explainability from Self-Explaining to Prediction-Only Vision Transformers via Task Arithmetic", authors:["Yuya Yoshikawa","Ryotaro Shimizu","Takahiro Kawashima","Yuki Saito"], venue:"NeurIPS", year:2026, date:"Dec 2026", type:"conference", citations:3, links:{} },
   { title:"Is Human Review Still All You Need? Measuring Quality Perception in Qualitative Figures", authors:["Ryugo Morita","Takuro Kawada","Ko Watanabe","Ryotaro Shimizu","Andreas Dengel"], venue:"NeurIPS Workshop", year:2026, date:"Dec 2026", type:"workshop", citations:0, links:{} },
@@ -203,6 +205,7 @@ const TRANSLATIONS = {
     // News
     "news.title":"News",
     "news.items":[
+      {date:"Dec 2026",text:'Paper accepted at <a href="https://iclr.cc/" target="_blank">ICLR 2027</a>.',isNew:true},
       {date:"Nov 2026",text:'Gave an invited talk at the <a href="https://www.datascientist.or.jp/symp/2026/" target="_blank">Data Scientist Association 13th Symposium</a> on data science in the era of AI agents.',isNew:true},
       {date:"Nov 2026",text:'Completed my first full marathon.',isNew:true},
       {date:"Oct 2026",text:'Won a <a href="https://chiyoda-tennis.jp/result/2026autumn_result/" target="_blank">local ward tennis tournament</a>.',isNew:false},
@@ -331,6 +334,7 @@ const TRANSLATIONS = {
     "pub.sort":"並び順","pub.sort.year":"新しい順","pub.sort.oldest":"古い順",
     "news.title":"ニュース",
     "news.items":[
+      {date:"2026年12月",text:'<a href="https://iclr.cc/" target="_blank">ICLR 2027</a>に論文が採択されました。',isNew:true},
       {date:"2026年11月",text:'<a href="https://www.datascientist.or.jp/symp/2026/" target="_blank">データサイエンティスト協会 第13回シンポジウム</a>にて招待講演を行いました。',isNew:true},
       {date:"2026年11月",text:'フルマラソンに初挑戦し、完走しました。',isNew:true},
       {date:"2026年10月",text:'<a href="https://chiyoda-tennis.jp/result/2026autumn_result/" target="_blank">区民テニス大会</a>で優勝しました。',isNew:false},
@@ -454,6 +458,7 @@ const TALKS = [
 
 // ===== Media Data =====
 const MEDIA = [
+  { source:"ZOZO Corporate", title:"ZOZOTOWN Implements AI-Powered Dynamic Thumbnail Optimization, Achieving 3.89% Revenue Increase from Search Traffic", titleJa:"ZOZOTOWN、検索結果のサムネイル画像をAIが自動で最適化 対象商品の検索経由の受注金額が3.89％向上", url:"https://corp.zozo.com/news/20261208-007704/", date:"Dec 2026" },
   { source:"ZOZO NEXT", title:"Joint research with CIT accepted at NeurIPS 2026", titleJa:"千葉工業大学とZOZO研究所の共同研究が機械学習分野のトップカンファレンス「NeurIPS 2026」に採択", url:"https://zozonext.com/news/20261125_zozoresearch_neurips", date:"Nov 2026" },
   { source:"ZOZO NEXT", title:"ZOZO NEXT and DFKI begin joint research on AI-driven R&D automation", titleJa:"ZOZO NEXTとドイツ人工知能研究センター（DFKI）、AIで研究開発の各工程を自動化する共同研究を開始", url:"https://zozonext.com/news/20261028_zozoresearch-dfki", date:"Oct 2026" },
   { source:"ZOZO TECH BLOG", title:"MIRU 2026 Participation Report", titleJa:"MIRU2026参加レポート", url:"https://techblog.zozo.com/entry/miru2026", date:"Aug 2026" },
