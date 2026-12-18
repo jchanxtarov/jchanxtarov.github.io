@@ -3,7 +3,7 @@
 // Run: python scripts/build-data.py
 const PUBLICATIONS = [
   // ── 2027 ──
-  { title:"Introspecting Alignment Shifts Beyond Behaviors Implanted Through Fine-Tuning", authors:["Kotaro Yoshida","Laura Gomezjurado Gonzalez","Yukinori Yamamoto","Yuji Naraki","Ryotaro Shimizu","Wenya Wang"], venue:"ICLR", year:2027, date:"Apr 2027", type:"conference", citations:0, links:{paper:"https://arxiv.org/abs/2608.04347"} },
+  { title:"Introspecting Alignment Shifts Beyond Behaviors Implanted Through Fine-Tuning", authors:["Kotaro Yoshida","Laura Gomezjurado Gonzalez","Yukinori Yamamoto","Yuji Naraki","Ryotaro Shimizu","Wenya Wang"], venue:"ICLR", year:2027, date:"Apr 2027", type:"conference", citations:1, links:{paper:"https://arxiv.org/abs/2608.04347"} },
   // ── 2026 ──
   { title:"Transferring Visual Explainability from Self-Explaining to Prediction-Only Vision Transformers via Task Arithmetic", authors:["Yuya Yoshikawa","Ryotaro Shimizu","Takahiro Kawashima","Yuki Saito"], venue:"NeurIPS", year:2026, date:"Dec 2026", type:"conference", citations:3, links:{} },
   { title:"Is Human Review Still All You Need? Measuring Quality Perception in Qualitative Figures", authors:["Ryugo Morita","Takuro Kawada","Ko Watanabe","Ryotaro Shimizu","Andreas Dengel"], venue:"NeurIPS Workshop", year:2026, date:"Dec 2026", type:"workshop", citations:0, links:{} },
@@ -130,7 +130,7 @@ const PUBLICATIONS = [
   { title:"Extraction of fashion themes focusing hashtags based on Guided LDA", authors:["Hiroya Furuta","Haruka Yamashita","Ryotaro Shimizu"], venue:"APIEMS", year:2022, date:"Dec 2022", type:"conference", citations:0, links:{} },
   { title:"Recommendation Item Selection Algorithm Considering the Recommendation Region in the Embedding Space", authors:["Tomoki Amano","Ryotaro Shimizu","Masayuki Goto"], venue:"APIEMS", year:2022, date:"Dec 2022", type:"conference", citations:0, links:{} },
   { title:"An Efficient Path Search Algorithm for Explainable Recommendation Based on Knowledge Graph and Reinforcement Learning", authors:["Guanyu Yang","Ryotaro Shimizu","Ayako Yamagiwa","Masayuki Goto"], venue:"APIEMS", year:2022, date:"Dec 2022", type:"conference", citations:0, links:{} },
-  { title:"Fashion Intelligence System: An Outfit Interpretation Utilizing Images and Rich Abstract Tags", authors:["Ryotaro Shimizu","Yuki Saito","Megumi Matsutani","Masayuki Goto"], venue:"Expert Systems with Applications", year:2022, date:"Nov 2022", type:"journal", citations:34, links:{} },
+  { title:"Fashion Intelligence System: An Outfit Interpretation Utilizing Images and Rich Abstract Tags", authors:["Ryotaro Shimizu","Yuki Saito","Megumi Matsutani","Masayuki Goto"], venue:"Expert Systems with Applications", year:2022, date:"Nov 2022", type:"journal", citations:35, links:{} },
   { title:"機械学習に基づくファッション特有の曖昧な表現を自動的に解釈するためのシステム", authors:["清水良太郎","斎藤侑輝","松谷恵","後藤正幸"], venue:"日本経営工学会 秋季大会", year:2022, date:"Nov 2022", type:"domestic", citations:0, links:{} },
   { title:"埋め込み空間における推薦領域を考慮した推薦アイテム獲得手法の提案", authors:["天野智貴","清水良太郎","後藤正幸"], venue:"日本経営工学会 秋季大会", year:2022, date:"Nov 2022", type:"domestic", citations:0, links:{} },
   { title:"Guided LDAによるファッションテーマの抽出及び推薦への応用", authors:["古田博也","山下遥","清水良太郎"], venue:"日本経営工学会 秋季大会", year:2022, date:"Nov 2022", type:"domestic", citations:0, links:{} },
