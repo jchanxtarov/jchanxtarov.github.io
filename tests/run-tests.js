@@ -397,6 +397,38 @@ function testVenueNotation() {
   }
 }
 
+function testFooterLastUpdated() {
+  log('\n🕐 Testing Footer Last-Updated Freshness...', 'cyan');
+
+  const sandbox = loadDataFile();
+  const en = sandbox.TRANSLATIONS.en['footer.update'];
+  const ja = sandbox.TRANSLATIONS.ja['footer.update'];
+
+  if (!assert(typeof en === 'string' && en.length > 0, 'footer.update (EN) should be defined')) return;
+  if (!assert(typeof ja === 'string' && ja.length > 0, 'footer.update (JA) should be defined')) return;
+
+  const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  const now = new Date();
+  const curYear = now.getFullYear();
+  const curMonth = now.getMonth() + 1;
+
+  const enMatch = en.match(/Last updated:\s*(\w+)\s+(\d{4})/);
+  if (!assert(enMatch, `footer.update (EN) should match "Last updated: <Month> <Year>" — got "${en}"`)) return;
+  const enMonth = MONTHS.indexOf(enMatch[1]) + 1;
+  const enYear = parseInt(enMatch[2], 10);
+  if (assert(enMonth === curMonth && enYear === curYear, `footer.update (EN) should be current month (${MONTHS[curMonth-1]} ${curYear}) — got "${enMatch[1]} ${enYear}"`)) {
+    log(`  ✓ EN footer.update is current (${enMatch[1]} ${enYear})`, 'green');
+  }
+
+  const jaMatch = ja.match(/最終更新：\s*(\d{4})年(\d{1,2})月/);
+  if (!assert(jaMatch, `footer.update (JA) should match "最終更新：YYYY年M月" — got "${ja}"`)) return;
+  const jaYear = parseInt(jaMatch[1], 10);
+  const jaMonth = parseInt(jaMatch[2], 10);
+  if (assert(jaYear === curYear && jaMonth === curMonth, `footer.update (JA) should be current month (${curYear}年${curMonth}月) — got "${jaYear}年${jaMonth}月"`)) {
+    log(`  ✓ JA footer.update is current (${jaYear}年${jaMonth}月)`, 'green');
+  }
+}
+
 function testTranslationCompleteness() {
   log('\n🌐 Testing Translation Completeness...', 'cyan');
 
@@ -881,6 +913,7 @@ function runAllTests() {
     testPublicationSorting();
     testVenueNotation();
     testTranslationCompleteness();
+    testFooterLastUpdated();
     testDateSortOrder();
   } catch (error) {
     log(`\n❌ Error running tests: ${error.message}`, 'red');
