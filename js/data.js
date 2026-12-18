@@ -312,7 +312,7 @@ const TRANSLATIONS = {
     "collab.contact":"Feel free to reach out via email or LinkedIn. I look forward to hearing from you!",
     "collab.email":"Contact Me",
     // Footer
-    "footer.visitors":"Visitor Map","footer.update":"Last updated: February 2026",
+    "footer.visitors":"Visitor Map","footer.update":"Last updated: December 2026",
   },
   ja: {
     "nav.about":"概要","nav.publications":"論文","nav.talks":"講演","nav.experience":"職歴","nav.education":"学歴","nav.teaching":"教育","nav.awards":"受賞","nav.media":"メディア","nav.service":"学術活動","nav.projects":"プロジェクト",
@@ -431,7 +431,7 @@ const TRANSLATIONS = {
     "collab.mentoring":"メンタリング","collab.mentoring.d":"AI・機械学習の研究やキャリアなどについてメンタリングを希望する学生を歓迎しています。学部生・大学院生の方、お気軽にご連絡ください。",
     "collab.contact":"お気軽にメールまたはLinkedInからご連絡ください。お待ちしております！",
     "collab.email":"お問い合わせ",
-    "footer.visitors":"訪問者マップ","footer.update":"最終更新：2026年2月",
+    "footer.visitors":"訪問者マップ","footer.update":"最終更新：2026年12月",
   }
 };
 
