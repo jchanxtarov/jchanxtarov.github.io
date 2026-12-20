@@ -52,7 +52,7 @@ const PUBLICATIONS = [
   { title:"購買間隔を考慮した時系列推薦モデルに基づくユーザ分析の検討", authors:["上向崇裕","清水良太郎","後藤正幸"], venue:"電子情報通信学会ソサイエティ大会", year:2025, date:"Sep 2025", type:"domestic", citations:0, links:{} },
   { title:"大規模画像言語モデルを用いた優先的データ拡張手法の提案", authors:["櫻井洸介","清水良太郎","後藤正幸"], venue:"電子情報通信学会ソサイエティ大会", year:2025, date:"Sep 2025", type:"domestic", citations:0, links:{} },
   { title:"深度情報を活用した画像分類モデルとその解釈性に関する検討", authors:["更家崚介","清水良太郎","後藤正幸"], venue:"電子情報通信学会ソサイエティ大会", year:2025, date:"Sep 2025", type:"domestic", citations:0, links:{} },
-  { title:"Explaining Black-box Model Predictions via Two-level Nested Feature Attributions with Consistency Property", authors:["Yuya Yoshikawa","Masanari Kimura","Ryotaro Shimizu","Yuki Saito"], venue:"IJCAI", year:2025, date:"Aug 2025", type:"conference", citations:2, links:{paper:"https://arxiv.org/abs/2405.14522"} },
+  { title:"Explaining Black-box Model Predictions via Two-level Nested Feature Attributions with Consistency Property", authors:["Yuya Yoshikawa","Masanari Kimura","Ryotaro Shimizu","Yuki Saito"], venue:"IJCAI", year:2025, date:"Aug 2025", type:"conference", citations:3, links:{paper:"https://arxiv.org/abs/2405.14522"} },
   { title:"曖昧なファッション表現を扱う画像検索のための一般投稿データ対応法の検討", authors:["堀田南","清水良太郎","平川優伎","後藤正幸"], venue:"MIRU", year:2025, date:"Jul 2025", type:"domestic", citations:0, links:{} },
   { title:"衣服のサイズを考慮した着用画像生成の検討", authors:["古澤拓也","清水良太郎","和田崇史"], venue:"MIRU", year:2025, date:"Jul 2025", type:"domestic", citations:0, links:{} },
   { title:"置換不変ニューラルネットワークによる集合データマッチングのための全身画像を用いた事前学習", authors:["秦淇策","清水良太郎","平川優伎","シモセラ・エドガー"], venue:"MIRU", year:2025, date:"Jul 2025", type:"domestic", citations:0, links:{} },
